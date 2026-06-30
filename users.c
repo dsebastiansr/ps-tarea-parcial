@@ -8,7 +8,7 @@ User *load_users(int *total_users) {
   FILE *file = fopen("vendedores.txt", "r");
 
   if (file == NULL) {
-    printf("No se pudo abrir users.txt\n");
+    printf("No se pudo abrir vendedores.txt\n");
     *total_users = 0;
     return NULL;
   }

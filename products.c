@@ -7,7 +7,7 @@ Product *load_products(int *total_products) {
   FILE *file = fopen("productos.txt", "r");
 
   if (file == NULL) {
-    printf("No se pudo abrir products.txt\n");
+    printf("No se pudo abrir productos.txt\n");
     *total_products = 0;
     return NULL;
   }
@@ -63,7 +63,7 @@ int save_products(Product *products, int total_products) {
   FILE *file = fopen("productos.txt", "w");
 
   if (file == NULL) {
-    printf("No se pudo guardar products.txt\n");
+    printf("No se pudo guardar productos.txt\n");
     return 0;
   }
 

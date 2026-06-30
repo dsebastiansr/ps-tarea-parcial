@@ -1,0 +1,64 @@
+Explicacion del orden de datos en las estructuras
+
+1. Estructura User
+
+typedef struct {
+  char username[30];
+  char password[30];
+  char name[60];
+} User;
+
+Esta estructura mantiene el mismo orden del archivo vendedores.txt:
+Usuario,clave,Nombre
+
+Por eso, al leer el archivo, los datos se guardan asi:
+username recibe el usuario.
+password recibe la clave.
+name recibe el nombre del vendedor.
+
+2. Estructura Product
+
+typedef struct {
+  int code;
+  char name[80];
+  int stock;
+  float cost;
+  float sale_price;
+} Product;
+
+Esta estructura mantiene el mismo orden del archivo productos.txt:
+Codigo_producto,Nombre_producto,cantidad_disponible,costo,precio_venta
+
+Por eso, al leer el archivo, los datos se guardan asi:
+code recibe el codigo del producto.
+name recibe el nombre del producto.
+stock recibe la cantidad disponible.
+cost recibe el costo.
+sale_price recibe el precio de venta.
+
+3. Estructura Sell
+
+typedef struct {
+  int invoice_number;
+  int product_code;
+  char product_name[80];
+  int quantity;
+  float cost;
+  float sale_price;
+  float total;
+  char sale_date[11];
+} Sell;
+
+Esta estructura guarda los datos necesarios para registrar una venta en ventas.txt:
+Num_factura,Codigo_producto,Nombre_producto,cantidad_vendida,costo,precio_venta,fecha_venta
+
+Los datos se guardan asi:
+invoice_number recibe el numero de factura.
+product_code recibe el codigo del producto.
+product_name recibe el nombre del producto.
+quantity recibe la cantidad vendida.
+cost recibe el costo del producto.
+sale_price recibe el precio de venta.
+sale_date recibe la fecha de venta en formato aaaa-mm-dd.
+
+El campo total se usa para mostrar el total de cada detalle de venta en pantalla.

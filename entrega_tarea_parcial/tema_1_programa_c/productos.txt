@@ -1,0 +1,15 @@
+101,Logitech M90 Mouse,0,5.50,10.00
+102,Redragon Kumara Keyboard,10,28.00,45.00
+103,Samsung 24 inch Monitor,8,120.00,180.00
+104,Lenovo Ideapad 3 Laptop,6,480.00,650.00
+105,JBL Tune 510BT Headphones,10,32.00,55.00
+106,Sony Bluetooth Speaker,7,40.00,70.00
+107,Kingston 64GB USB Drive,30,4.00,8.50
+108,Kingston 480GB SSD,10,35.00,58.00
+109,Samsung USB C Charger,18,7.50,15.00
+110,2m HDMI Cable,40,2.80,7.00
+111,Logitech C270 Webcam,9,22.00,38.00
+112,TP-Link Archer C6 Router,7,38.00,65.00
+113,Logitech G203 Gaming Mouse,14,18.00,32.00
+114,Microsoft Wireless Keyboard,11,20.00,36.00
+115,Epson L3250 Printer,5,165.00,230.00

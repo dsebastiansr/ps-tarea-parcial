@@ -167,7 +167,7 @@ int save_sells(Sell *sells, int total_sells) {
   FILE *file = fopen("ventas.txt", "a");
 
   if (file == NULL) {
-    printf("No se pudo abrir sales.txt\n");
+    printf("No se pudo abrir ventas.txt\n");
     return 0;
   }
 
